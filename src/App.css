@@ -1,0 +1,108 @@
+:root {
+  --orange: #E8520A;
+  --saffron: #F4A835;
+  --gold: #D4A017;
+  --green: #2D9B5E;
+  --blue: #1A6B8A;
+  --purple: #7B3FA0;
+  --cream: #FFFCF5;
+  --light-bg: #FFF3E8;
+  --white: #FFFFFF;
+  --dark: #1A0A00;
+  --text: #333333;
+  --text-light: #777777;
+  --border: rgba(232,82,10,0.15);
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Poppins', sans-serif;
+  --font-script: 'Satisfy', cursive;
+  --font-accent: 'Cinzel', serif;
+  --shadow-sm: 0 2px 12px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 24px rgba(0,0,0,0.12);
+  --shadow-lg: 0 8px 40px rgba(0,0,0,0.18);
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: linear-gradient(var(--orange), var(--saffron)); border-radius: 3px; }
+
+img { display: block; max-width: 100%; }
+
+.section-tag {
+  font-family: var(--font-accent);
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: var(--orange);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(26px, 3.5vw, 44px);
+  font-weight: 700;
+  color: var(--dark);
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.section-title em { color: var(--orange); font-style: italic; }
+
+.section-sub {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--text-light);
+  line-height: 1.8;
+  max-width: 500px;
+}
+
+.btn-orange {
+  background: linear-gradient(135deg, var(--orange), #C94508);
+  color: white;
+  border: none;
+  padding: 13px 28px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: all 0.3s;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(232,82,10,0.35);
+}
+
+.btn-orange:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(232,82,10,0.45);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--orange);
+  border: 2px solid var(--orange);
+  padding: 11px 28px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: all 0.3s;
+}
+
+.btn-outline:hover {
+  background: var(--orange);
+  color: white;
+  transform: translateY(-2px);
+}

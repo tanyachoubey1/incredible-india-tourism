@@ -1,0 +1,117 @@
+.state-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(0,0,0,0.06);
+  transition: all 0.4s;
+  position: relative;
+}
+
+.state-card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.sc-img-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.sc-img {
+  width: 100%;
+  height: 195px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.state-card:hover .sc-img { transform: scale(1.08); }
+
+.sc-img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.1) 50%, transparent 100%);
+}
+
+.sc-count {
+  position: absolute;
+  top: 12px; right: 12px;
+  color: white;
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 20px;
+  letter-spacing: 0.3px;
+}
+
+.sc-nick-overlay {
+  position: absolute;
+  bottom: 10px; left: 12px;
+  font-family: var(--font-accent);
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: rgba(255,255,255,0.85);
+  text-transform: uppercase;
+}
+
+.sc-body { padding: 16px 18px 14px; }
+
+.sc-name {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+.sc-meta-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.sc-meta {
+  font-family: var(--font-body);
+  font-size: 11.5px;
+  color: var(--text-light);
+  background: var(--light-bg);
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+.sc-food {
+  font-family: var(--font-body);
+  font-size: 11.5px;
+  color: var(--text-light);
+  font-style: italic;
+  margin-bottom: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sc-cta-wrap {
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+}
+
+.sc-cta {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: letter-spacing 0.3s;
+}
+
+.state-card:hover .sc-cta { letter-spacing: 0.5px; }
+
+.sc-bottom-bar {
+  height: 3px;
+  width: 0;
+  transition: width 0.4s;
+}
+
+.state-card:hover .sc-bottom-bar { width: 100%; }
